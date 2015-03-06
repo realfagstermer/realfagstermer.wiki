@@ -3,6 +3,10 @@
 * Viss ein gjer ei redigering, men ønskjer å gå attende seinare og gjere meir på termen, så legg inn emneknaggen #ikkjeferdig i nota. 
 
 
+## Ting vi må tenke over
+* Korleis omset vi mest fornuftig med tanke på å bruke det som ordliste seinare? Eit døme er termen "ANSI-standarder", som i bokmålsoppføringa har masse alternative termar av typen "ANSI-X3214566", som ikkje er synonym.
+
+
 ## Tips frå Dan Michael
 Mulighet for å navigere i Realfagstermene her:
 
