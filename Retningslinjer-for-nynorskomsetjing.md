@@ -4,7 +4,7 @@
 
 
 ## Ting vi må tenke over
-* Korleis omset vi mest fornuftig med tanke på å bruke det som ordliste seinare? Eit døme er termen "ANSI-standarder", som i bokmålsoppføringa har masse alternative termar av typen "ANSI-X3214566", som ikkje er synonym.
+* Korleis omset vi mest fornuftig med tanke på å bruke det som ordliste seinare? Eit døme er termen "ANSI-standarder", som i bokmålsoppføringa har masse alternative termar av typen "ANSI-X3214566", som ikkje er synonym. Det er berre ~2500 av dei 13500 termane som har alternative termar på bokmål, så det går an å sile dei ut i ei eiga liste og gå gjennom dei på slutten.
 
 
 ## Tips frå Dan Michael
